@@ -8,8 +8,8 @@
 **أرشيف رقمي آمن للقرارات والصادر والوارد داخل المؤسسة. يحفظ كل مستند ويرتّبه، وتجده في ثوانٍ.**<br>
 *A secure digital archive for an organisation's decisions, outgoing and incoming mail. Every document filed, organised and found in seconds.*
 
-![Arabic](https://img.shields.io/badge/واجهة-عربية%20RTL-0E7490?style=for-the-badge)
-![LAN](https://img.shields.io/badge/يعمل-على%20شبكة%20المؤسسة-1E3A5F?style=for-the-badge)
+![Arabic](https://img.shields.io/badge/Interface-Arabic%20RTL-0E7490?style=for-the-badge)
+![LAN](https://img.shields.io/badge/Runs%20on-Local%20network-1E3A5F?style=for-the-badge)
 ![SQL Server](https://img.shields.io/badge/SQL-Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 
 </div>

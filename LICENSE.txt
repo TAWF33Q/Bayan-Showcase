@@ -1,0 +1,15 @@
+بيان — منظومة أرشفة وإدارة المستندات
+Bayan — Document Archiving & Management System
+
+جميع الحقوق محفوظة لـ DesignStore © 2026
+© 2026 DesignStore. All rights reserved.
+
+هذا المستودع صفحة عرض فقط، ولا يحتوي على الشيفرة المصدرية للمنظومة.
+لا يجوز نسخ الصور أو الشعار أو المحتوى أو إعادة نشره أو استخدامه تجاريًا دون إذن كتابي من DesignStore.
+
+This repository is a showcase only and does not contain the system's source code.
+The screenshots, logo and text may not be copied, redistributed or used commercially
+without written permission from DesignStore.
+
+تصميم وتنفيذ DesignStore · من الفكرة إلى التطبيق
+Designed & developed by DesignStore · From idea to app

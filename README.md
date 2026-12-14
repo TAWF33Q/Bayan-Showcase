@@ -1,52 +1,60 @@
 <div align="center">
 
-<img src="assets/logo.svg" width="180" alt="بيان">
+<img src="assets/icon.png" width="128" alt="بيان">
 
 # بيان — منظومة أرشفة وإدارة المستندات
 ### Bayan — Document Archiving & Management System
 
-**أرشيف رقمي آمن للقرارات والصادر والوارد داخل المؤسسة. يحفظ كل مستند ويرتّبه، وتجده في ثوانٍ.**<br>
-*A secure digital archive for an organisation's decisions, outgoing and incoming mail. Every document filed, organised and found in seconds.*
+**أرشيف رقمي آمن للقرارات والصادر والوارد داخل المؤسسة، يعمل من عدة أجهزة على شبكة محلية ودون إنترنت.**<br>
+*A secure digital archive for an organisation's decisions, outgoing and incoming mail, used from several machines on a local network, with no internet needed.*
 
-![Arabic](https://img.shields.io/badge/Interface-Arabic%20RTL-0E7490?style=for-the-badge)
-![LAN](https://img.shields.io/badge/Runs%20on-Local%20network-1E3A5F?style=for-the-badge)
-![SQL Server](https://img.shields.io/badge/SQL-Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Version](https://img.shields.io/badge/Version-1.1.3-A8723A?style=for-the-badge)
+![Offline](https://img.shields.io/badge/Runs-Offline%20on%20LAN-17191C?style=for-the-badge)
+![Arabic](https://img.shields.io/badge/Interface-Arabic%20RTL-6F4A23?style=for-the-badge)
+![Dark mode](https://img.shields.io/badge/Light%20%26%20Dark-Mode-2B2F34?style=for-the-badge)
 
 </div>
 
 ---
 
-<p align="center"><img src="screenshots/bayan-search.jpg" alt="بيان — البحث المتقدم في الأرشيف" width="900"></p>
+<p align="center"><img src="screenshots/bayan-dashboard-light.jpg" alt="بيان — لوحة التحكم" width="900"></p>
 
 ## ✨ المميزات · Features
 
 | | |
 |---|---|
-| 🗂️ **أرشفة القرارات والصادر والوارد** | تسجيل كل مستند ببياناته (الرقم، السنة، تاريخ الصدور، الموضوع) وإرفاق ملفه، في أرشيف واحد مرتّب. <br>*File every decision, outgoing and incoming letter with its details and attachment, in one organised archive.* |
-| 🔎 **بحث متقدم** | بحث بنوع المستند والعنوان والرقم والسنة والتاريخ والموضوع ودرجة السرية ووجود الملف. <br>*Search by type, title, number, year, date, subject, confidentiality and attachment.* |
-| 🔒 **درجات السرية** | تصنيف المستندات حسب السرية، ولا يرى كل مستخدم إلا ما تسمح به صلاحيته. <br>*Confidentiality levels; each user sees only what their role allows.* |
-| 👥 **المستخدمون والصلاحيات** | أدوار جاهزة: مالك، مدير نظام، مدخل بيانات، مستخدم عرض. <br>*Ready-made roles: owner, administrator, data entry, viewer.* |
-| 🧑‍💼 **الموظفون** | ملفات الموظفين والمسميات الوظيفية، مع بحث وتصفية وتصدير. <br>*Employee records and job titles, with search, filters and export.* |
-| 📜 **سجل العمليات** | كل إضافة أو تعديل أو تنزيل مسجّل باسم من قام به ووقته، مع تصدير PDF و Excel. <br>*Every add, edit and download is logged with who and when; export to PDF and Excel.* |
-| 💾 **النسخ الاحتياطي والاستعادة** | نسخ احتياطية للقاعدة والمرفقات، مع فحص سلامة قبل أي استعادة. <br>*Backups of the database and attachments, with an integrity check before any restore.* |
-| 🖨️ **طباعة وتصدير** | طباعة بطاقة المستند وتنزيله PDF. <br>*Print a document card or download it as PDF.* |
-| 🌐 **على شبكة المؤسسة** | نسخة واحدة على جهاز داخلي، ويدخل الموظفون من المتصفح. البيانات لا تغادر المؤسسة. <br>*One install on an internal machine; staff use it from the browser. Data never leaves the organisation.* |
-| 🏛️ **هوية كل جهة** | اسم المؤسسة وشعارها وبياناتها تُضبط من داخل المنظومة، وكل عميل له قاعدة بيانات مستقلة. <br>*Each client's name, logo and details are set inside the app, with its own separate database.* |
+| 🗂️ **أرشفة القرارات والصادر والوارد** | تسجيل كل مستند ببياناته وتصنيفه وإرفاق ملفه، في أرشيف واحد مرتّب. <br>*File every decision, outgoing and incoming letter with its details, category and attachment, in one organised archive.* |
+| 🖨️ **مسح ضوئي مباشر** | مسح صفحة واحدة أو عدة صفحات من وحدة التغذية الآلية في ملف PDF واحد، من سكنر كل جهاز. <br>*Scan one page or many from the document feeder into a single PDF, from each machine's own scanner.* |
+| 🖥️ **عدة أجهزة في وقت واحد** | جهاز رئيسي يحفظ كل المستندات مركزيًا، وأجهزة فرعية تعمل من المتصفح دون انتظار بعضها. <br>*One main machine stores everything centrally; workstations use the browser at the same time.* |
+| 📴 **دون إنترنت** | يعمل على شبكة محلية مغلقة (Wi-Fi أو كابل)، وكل ما يحتاجه داخل حزمة التثبيت. <br>*Runs on a closed local network (Wi-Fi or cable); everything it needs ships in the installer.* |
+| 🔒 **حماية واضحة** | اتصال HTTPS داخل الشبكة، وبصمة لكل ملف تكشف التلف أو العبث وتنبّه عند رفع ملف مكرر. <br>*HTTPS inside the network, and a fingerprint on every file that detects damage or tampering and flags duplicates.* |
+| 👥 **أربعة أدوار** | مالك النظام، مدير النظام، مدخل البيانات، مستخدم عرض، والصلاحيات يتحقق منها الخادم نفسه. <br>*Owner, administrator, data entry and viewer, with permissions enforced by the server itself.* |
+| 📜 **سجل عمليات كامل** | من فعل ماذا ومتى ومن أي جهاز، مع القيم قبل التعديل وبعده. <br>*Who did what, when and from which machine, with values before and after each edit.* |
+| 📊 **تقارير وتنبيهات** | تصدير نتائج البحث، وإحصائية حسب النوع والسنة، ونشاط المستخدمين، وتنبيهات إدارية في لوحة التحكم. <br>*Search export, statistics by type and year, user activity, and admin alerts on the dashboard.* |
+| 💾 **نسخ احتياطي يومي** | نسخة تلقائية كل يوم مع الاحتفاظ بآخر 14 نسخة، ونسخ يدوي واستعادة. <br>*An automatic daily backup keeping the last 14, plus manual backup and restore.* |
+| 🌙 **وضع ليلي** | هوية فحمية ونحاسية بوضعين نهاري وليلي. <br>*A charcoal-and-copper identity in light and dark modes.* |
+| 🏛️ **هوية كل جهة** | اسم المؤسسة وشعارها يُضبطان من داخل المنظومة، وكل عميل له قاعدة بيانات مستقلة. <br>*Each client's name and logo are set inside the app, with its own separate database.* |
 
 ## 📸 لقطات · Screenshots
 
 <table>
 <tr>
-<td width="50%"><img src="screenshots/bayan-login.jpg" alt="شاشة الدخول"><br><sub>شاشة الدخول · <i>Sign-in</i></sub></td>
-<td width="50%"><img src="screenshots/bayan-document-new.jpg" alt="إضافة مستند"><br><sub>إضافة مستند · <i>Add a document</i></sub></td>
+<td width="50%"><img src="screenshots/bayan-login-light.jpg" alt="شاشة الدخول"><br><sub>شاشة الدخول · <i>Sign-in</i></sub></td>
+<td width="50%"><img src="screenshots/bayan-login-dark.jpg" alt="شاشة الدخول بالوضع الليلي"><br><sub>الدخول بالوضع الليلي · <i>Sign-in, dark mode</i></sub></td>
 </tr>
 <tr>
-<td width="50%"><img src="screenshots/bayan-search.jpg" alt="البحث المتقدم"><br><sub>البحث المتقدم · <i>Advanced search</i></sub></td>
-<td width="50%"><img src="screenshots/bayan-backup.jpg" alt="النسخ الاحتياطي"><br><sub>النسخ الاحتياطي والاستعادة · <i>Backup &amp; restore</i></sub></td>
+<td width="50%"><img src="screenshots/bayan-dashboard-dark.jpg" alt="لوحة التحكم بالوضع الليلي"><br><sub>لوحة التحكم بالوضع الليلي · <i>Dashboard, dark mode</i></sub></td>
+<td width="50%"><img src="screenshots/bayan-roles.jpg" alt="المستخدمون والأدوار"><br><sub>المستخدمون والأدوار · <i>Users &amp; roles</i></sub></td>
+</tr>
+<tr>
+<td width="50%"><img src="screenshots/bayan-installer.jpg" alt="المثبّت"><br><sub>المثبّت · <i>Installer</i></sub></td>
+<td width="50%"><img src="screenshots/bayan-update.jpg" alt="تحديث نسخة مثبّتة"><br><sub>التحديث مع الحفاظ على البيانات · <i>Update, keeping all data</i></sub></td>
 </tr>
 </table>
 
-<sub>البيانات في اللقطات تجريبية، وأُزيل منها اسم الجهة المستخدِمة. · <i>Screenshots use test data, with the client's name removed.</i></sub>
+<p align="center"><img src="screenshots/bayan-about.jpg" alt="حول بيان" width="340"><br><sub>حول بيان · <i>About Bayan</i></sub></p>
+
+<sub>اللقطات من نسخة تجريبية بقاعدة بيانات فارغة. · <i>Screenshots are from a test install with an empty database.</i></sub>
 
 ## 🧰 بُنيت بـ · Built with
 
@@ -54,8 +62,8 @@
 
 ## 🚀 طلب نسخة · Get Bayan
 
-تُركَّب بيان لكل جهة على جهاز داخلي في شبكتها، بقاعدة بيانات نظيفة خاصة بها، ويُنشئ صاحب النسخة حسابه بنفسه عند أول تشغيل. لا توجد أي كلمات مرور افتراضية.<br>
-*Installed per organisation on an internal machine, with its own clean database. The owner creates their own account on first run. There are no default passwords.*
+تُركَّب بيان لكل جهة على جهاز داخلي في شبكتها، بقاعدة بيانات نظيفة خاصة بها، ويُنشئ صاحب النسخة حسابه بنفسه عند التثبيت. لا توجد أي كلمات مرور افتراضية، والتحديثات تحافظ على كل البيانات.<br>
+*Installed per organisation on an internal machine, with its own clean database. The owner creates their own account during setup. There are no default passwords, and updates keep all data.*
 
 لطلب عرض تجريبي: [واتساب](https://wa.me/218922925816) · [DesignStore](https://tawf33q.github.io/design-store/)
 
